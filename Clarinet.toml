@@ -1,0 +1,16 @@
+[project]
+name = "blockchain-academic-research-collaboration"
+description = "Blockchain project: blockchain-academic-research-collaboration"
+authors = ["Clementhope14179 <>"]
+telemetry = false
+cache_dir = ".clarinet"
+requirements = []
+
+[contracts.research-collaboration-hub]
+path = "contracts/research-collaboration-hub.clar"
+depends_on = []
+
+[contracts.academic-funding-distributor]
+path = "contracts/academic-funding-distributor.clar"
+depends_on = []
+
